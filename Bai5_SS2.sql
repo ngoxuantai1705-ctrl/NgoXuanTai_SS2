@@ -1,0 +1,5 @@
+ALTER TABLE users
+DROP COLUMN phone;
+
+ALTER TABLE users
+ADD phone VARCHAR(15);
